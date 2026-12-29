@@ -21,7 +21,7 @@ license: https://creativecommons.org/licenses/by/4.0/
 prefixes:
   afr:        http://purl.allotrope.org/ontologies/result#
   AFQ:        http://purl.allotrope.org/ontologies/quality#
-  BeStMeta:   https://w3id.org/BeStMeta/
+  BeStMeta:   https://w3id.org/bestmeta/
   CHEBI:      http://purl.obolibrary.org/obo/CHEBI_
   CHMO:       http://purl.obolibrary.org/obo/CHMO_
   dcterms:    http://purl.org/dc/terms/
@@ -428,7 +428,7 @@ classes:
 ### Hardware and Acquisition ###
 ################################
 
-  HardwareandAcquisition:
+  HardwareAndAcquisition:
     description: >-
       Defines video hardware configuration (camera or microscope) and
       acquisiiton or recording parameters used during experiments.
@@ -1024,7 +1024,7 @@ slots:
     description: >-
       Hardware and acquisition configuration used to record the video
       dataset.
-    range: HardwareandAcquisition
+    range: HardwareAndAcquisition
     inlined: true
     
 
